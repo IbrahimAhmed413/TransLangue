@@ -1,8 +1,7 @@
-/* About Page Styles */
 .about-page-wrapper {
   min-height: 100vh;
-  background: #f8f9fa;
-  padding-top: 80px; /* Account for fixed header */
+  background: rgba(240, 247, 255, 0.5);
+  padding-top: 80px;
 }
 
 .about-container {
@@ -18,7 +17,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #2c3e50 0%, #3b4d63 100%);
   color: white;
   overflow: hidden;
   text-align: center;
@@ -36,7 +35,7 @@
 .about-hero-orb {
   position: absolute;
   border-radius: 50%;
-  background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+  background: linear-gradient(45deg, #f0b429, #d39b20);
   filter: blur(60px);
   animation: about-float 8s ease-in-out infinite;
 }
@@ -83,21 +82,20 @@
   display: inline-flex;
   align-items: center;
   padding: 0.5rem 1rem;
-  /* background: rgba(255, 255, 255, 0.2); */
   border-radius: 25px;
   font-size: 0.9rem;
   font-weight: 500;
-  /* margin-bottom: 2rem; */
   margin-top: 3%;
   backdrop-filter: blur(10px);
   border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.15);
 }
 
 .about-hero-title {
   font-size: 4rem;
   font-weight: 700;
   margin-bottom: 1rem;
-  background: linear-gradient(45deg, #ffffff, #e0e6ff);
+  background: linear-gradient(45deg, #ffffff, rgba(240, 247, 255, 0.9));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -137,7 +135,7 @@
 .about-stat-number {
   font-size: 2.5rem;
   font-weight: 700;
-  background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+  background: linear-gradient(45deg, #f0b429, #d39b20);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -167,9 +165,9 @@
 .about-section-title {
   font-size: 3rem;
   font-weight: 700;
-  color: #333;
+  color: #2c3e50;
   margin-bottom: 1rem;
-  background: linear-gradient(135deg, #667eea, #764ba2);
+  background: linear-gradient(135deg, #2c3e50, #3b4d63);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -177,7 +175,7 @@
 
 .about-section-subtitle {
   font-size: 1.2rem;
-  color: #666;
+  color: #4a607a;
   max-width: 600px;
   margin: 0 auto;
   line-height: 1.6;
@@ -185,7 +183,7 @@
 
 /* Mission Section */
 .about-mission-section {
-  padding: 0;
+  padding: 6rem 0;
   background: white;
 }
 
@@ -208,9 +206,9 @@
   gap: 0.75rem;
   padding: 1rem 2rem;
   background: transparent;
-  border: 2px solid #e0e6ff;
+  border: 2px solid rgba(224, 238, 255, 0.8);
   border-radius: 15px;
-  color: #666;
+  color: #4a607a;
   font-weight: 600;
   font-size: 1rem;
   cursor: pointer;
@@ -218,16 +216,16 @@
 }
 
 .about-tab-button:hover {
-  border-color: #667eea;
-  color: #667eea;
+  border-color: #2c3e50;
+  color: #2c3e50;
   transform: translateY(-2px);
 }
 
 .about-tab-button.about-active {
-  background: linear-gradient(135deg, #667eea, #764ba2);
+  background: linear-gradient(135deg, #2c3e50, #3b4d63);
   border-color: transparent;
   color: white;
-  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+  box-shadow: 0 8px 25px rgba(44, 62, 80, 0.3);
 }
 
 .about-tab-icon {
@@ -250,11 +248,11 @@
 }
 
 .about-mission-card {
-  background: linear-gradient(135deg, #f8f9ff, #e8f2ff);
+  background: linear-gradient(135deg, rgba(240, 247, 255, 0.3), rgba(224, 238, 255, 0.3));
   padding: 3rem;
   border-radius: 25px;
   text-align: center;
-  border: 1px solid rgba(102, 126, 234, 0.1);
+  border: 1px solid rgba(44, 62, 80, 0.1);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
 }
 
@@ -267,22 +265,22 @@
 .about-mission-card h3 {
   font-size: 2rem;
   font-weight: 700;
-  color: #333;
+  color: #2c3e50;
   margin-bottom: 1.5rem;
 }
 
 .about-mission-card p {
   font-size: 1.1rem;
   line-height: 1.8;
-  color: #555;
+  color: #4a607a;
   max-width: 700px;
   margin: 0 auto;
 }
 
 /* Research Section */
 .about-research-section {
-  padding:0;
-  background: #f8f9fa;
+  padding: 6rem 0;
+  background: rgba(240, 247, 255, 0.5);
 }
 
 .about-research-grid {
@@ -335,13 +333,13 @@
 .about-research-title {
   font-size: 1.4rem;
   font-weight: 600;
-  color: #333;
+  color: #2c3e50;
   margin-bottom: 1rem;
   line-height: 1.3;
 }
 
 .about-research-description {
-  color: #666;
+  color: #4a607a;
   line-height: 1.7;
   font-size: 0.95rem;
 }
@@ -360,7 +358,7 @@
 
 /* Activities Section */
 .about-activities-section {
-  padding:  0;
+  padding: 6rem 0;
   background: white;
 }
 
@@ -372,10 +370,10 @@
 }
 
 .about-activity-card {
-  background: linear-gradient(135deg, #f8f9ff, #ffffff);
+  background: linear-gradient(135deg, rgba(240, 247, 255, 0.3), #ffffff);
   padding: 3rem;
   border-radius: 25px;
-  border: 1px solid rgba(102, 126, 234, 0.1);
+  border: 1px solid rgba(44, 62, 80, 0.1);
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
   opacity: 0;
   transform: translateY(30px);
@@ -395,16 +393,16 @@
 .about-activity-title {
   font-size: 1.8rem;
   font-weight: 700;
-  color: #333;
+  color: #2c3e50;
   margin-bottom: 1rem;
-  background: linear-gradient(135deg, #667eea, #764ba2);
+  background: linear-gradient(135deg, #2c3e50, #3b4d63);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
 .about-activity-description {
-  color: #666;
+  color: #4a607a;
   line-height: 1.7;
   font-size: 1rem;
 }
@@ -420,34 +418,33 @@
   align-items: center;
   gap: 1rem;
   padding: 0.75rem;
-  background: rgba(102, 126, 234, 0.05);
+  background: rgba(44, 62, 80, 0.08);
   border-radius: 12px;
   transition: all 0.3s ease;
 }
 
 .about-activity-item:hover {
-  background: rgba(102, 126, 234, 0.1);
+  background: rgba(44, 62, 80, 0.15);
   transform: translateX(5px);
 }
 
 .about-item-bullet {
   width: 8px;
   height: 8px;
-  background: linear-gradient(45deg, #667eea, #764ba2);
+  background: linear-gradient(45deg, #2c3e50, #3b4d63);
   border-radius: 50%;
   flex-shrink: 0;
 }
 
 .about-activity-item span {
-  color: #555;
+  color: #4a607a;
   font-weight: 500;
 }
 
 /* Team Section */
 .about-team-section {
-  padding:  0;
-  padding-bottom: 2%;
-  background: linear-gradient(135deg, #f8f9ff, #e8f2ff);
+  padding: 6rem 0 4rem 0;
+  background: linear-gradient(135deg, rgba(240, 247, 255, 0.3), rgba(224, 238, 255, 0.3));
 }
 
 .about-team-grid {
@@ -491,11 +488,11 @@
   height: 100px;
   margin: 0 auto 2rem;
   border-radius: 50%;
-  background: linear-gradient(45deg, #667eea, #764ba2);
+  background: linear-gradient(45deg, #2c3e50, #3b4d63);
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 15px 30px rgba(102, 126, 234, 0.3);
+  box-shadow: 0 15px 30px rgba(44, 62, 80, 0.3);
 }
 
 .about-avatar-emoji {
@@ -509,9 +506,9 @@
   left: -10px;
   width: 120px;
   height: 120px;
-  border: 3px solid rgba(102, 126, 234, 0.3);
+  border: 3px solid rgba(44, 62, 80, 0.3);
   border-radius: 50%;
-  border-top-color: #667eea;
+  border-top-color: #2c3e50;
   animation: about-spin 3s linear infinite;
 }
 
@@ -524,26 +521,26 @@
 .about-team-name {
   font-size: 1.4rem;
   font-weight: 700;
-  color: #333;
+  color: #2c3e50;
   margin-bottom: 0.5rem;
 }
 
 .about-team-role {
   font-size: 1rem;
   font-weight: 600;
-  color: #667eea;
+  color: #3b4d63;
   margin-bottom: 0.5rem;
 }
 
 .about-team-specialty {
   font-size: 0.9rem;
-  color: #888;
+  color: #4a607a;
   margin-bottom: 1rem;
   font-style: italic;
 }
 
 .about-team-description {
-  color: #666;
+  color: #4a607a;
   line-height: 1.6;
   font-size: 0.9rem;
 }
@@ -554,7 +551,7 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.05), rgba(118, 75, 162, 0.05));
+  background: linear-gradient(135deg, rgba(44, 62, 80, 0.05), rgba(59, 77, 99, 0.05));
   opacity: 0;
   transition: opacity 0.3s ease;
   border-radius: 25px;
@@ -564,7 +561,7 @@
 .about-cta-section {
   position: relative;
   padding: 6rem 0;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #2c3e50 0%, #3b4d63 100%);
   color: white;
   overflow: hidden;
 }
@@ -597,7 +594,7 @@
 .about-cta-orb {
   position: absolute;
   border-radius: 50%;
-  background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+  background: linear-gradient(45deg, #f0b429, #d39b20);
   filter: blur(60px);
   animation: about-float 6s ease-in-out infinite;
 }
@@ -622,7 +619,7 @@
   font-size: 2.5rem;
   font-weight: 700;
   margin-bottom: 1.5rem;
-  background: linear-gradient(45deg, #ffffff, #e0e6ff);
+  background: linear-gradient(45deg, #ffffff, rgba(240, 247, 255, 0.9));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -662,14 +659,14 @@
 }
 
 .about-cta-primary {
-  background: linear-gradient(45deg, #ff6b6b, #ff8e53);
+  background: linear-gradient(45deg, #f0b429, #d39b20);
   color: white;
-  box-shadow: 0 8px 25px rgba(255, 107, 107, 0.4);
+  box-shadow: 0 8px 25px rgba(240, 180, 41, 0.4);
 }
 
 .about-cta-primary:hover {
   transform: translateY(-3px);
-  box-shadow: 0 12px 35px rgba(255, 107, 107, 0.5);
+  box-shadow: 0 12px 35px rgba(240, 180, 41, 0.5);
 }
 
 .about-cta-secondary {
@@ -692,15 +689,6 @@
   }
   50% {
     transform: translateY(-20px);
-  }
-}
-
-@keyframes about-wave-animation {
-  0% {
-    transform: translate(-50%, -50%) rotate(0deg);
-  }
-  100% {
-    transform: translate(-50%, -50%) rotate(360deg);
   }
 }
 
@@ -875,7 +863,7 @@
 /* Focus styles for accessibility */
 .about-tab-button:focus,
 .about-cta-button:focus {
-  outline: 3px solid #ff6b6b;
+  outline: 3px solid #f0b429;
   outline-offset: 2px;
 }
 

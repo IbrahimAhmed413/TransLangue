@@ -23,7 +23,7 @@ const Header = () => {
   };
 
   const navItems = [
-    { name: 'Home', path: '/home' },
+    { name: 'Home', path: '/' },
     { name: 'About', path: '/about' },
     { name: 'BOG', path: '/bog' },
     { name: 'Research', path: '/research' },
